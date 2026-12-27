@@ -37,7 +37,11 @@ jobs:
           cp index.html script.js robots.txt sitemap.xml _site/
           cp assets/* _site/assets/
           cat src/css/*.css > _site/styles.css
+          for f in zoho-crm zoho-books zoho-creator zoho-flow zoho-analytics; do
+            curl -fsSL -o "_site/assets/$f.png" "https://raw.githubusercontent.com/GitHozaifa/halden-sync-assets/main/$f.png"
+          done
           node scripts/build-og.mjs
+          ls -la _site _site/assets
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
