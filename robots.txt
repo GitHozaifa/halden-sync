@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://githozaifa.github.io/halden-sync/sitemap.xml
