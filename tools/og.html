@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Halden Sync — social share card</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@500;700;800&display=swap">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1200px; height: 630px; overflow: hidden; }
+body {
+  position: relative; font-family: "Manrope", sans-serif; color: #fff;
+  background:
+    radial-gradient(46% 62% at 88% 10%, rgba(14,99,119,.85) 0%, rgba(14,99,119,0) 70%),
+    radial-gradient(40% 50% at 96% 92%, rgba(94,234,212,.24) 0%, rgba(94,234,212,0) 70%),
+    radial-gradient(36% 46% at 0% 100%, rgba(94,234,212,.14) 0%, rgba(94,234,212,0) 70%),
+    linear-gradient(165deg, #081B34 0%, #0B1F3A 55%, #0A2138 100%);
+  padding: 64px 72px 56px; display: flex; flex-direction: column;
+}
+.grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(255,255,255,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.05) 1px, transparent 1px); background-size: 72px 72px; -webkit-mask-image: radial-gradient(80% 75% at 60% 35%, #000 0%, transparent 80%); }
+.top { display: flex; align-items: center; gap: 16px; position: relative; }
+.mark { width: 58px; height: 58px; border-radius: 16px; box-shadow: 0 10px 30px -8px rgba(94,234,212,.55); }
+.brand { font-family: "Fraunces", serif; font-weight: 600; font-size: 40px; letter-spacing: -0.02em; }
+.brand span { color: #5EEAD4; margin-left: 8px; }
+.pill { margin-left: auto; padding: 10px 20px; border-radius: 999px; border: 1px solid rgba(94,234,212,.35); background: rgba(94,234,212,.08); color: #A7F3DF; font-size: 15px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+h1 { position: relative; margin-top: 54px; font-family: "Fraunces", serif; font-weight: 500; font-size: 82px; line-height: 1.04; letter-spacing: -0.028em; max-width: 980px; }
+h1 em { font-style: italic; font-weight: 400; color: #5EEAD4; }
+.bottom { position: relative; margin-top: auto; display: flex; align-items: flex-end; justify-content: space-between; gap: 30px; padding-top: 26px; border-top: 1px solid rgba(255,255,255,.14); }
+.tag { font-family: "Fraunces", serif; font-style: italic; font-weight: 400; font-size: 30px; color: #5EEAD4; }
+.sub { margin-top: 8px; font-size: 21px; color: rgba(224,235,247,.78); font-weight: 500; }
+.url { text-align: right; font-size: 21px; font-weight: 700; color: #fff; white-space: nowrap; }
+.url small { display: block; font-size: 15px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: rgba(224,235,247,.6); margin-bottom: 6px; }
+</style></head>
+<body>
+<div class="grid"></div>
+<div class="top">
+  <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="g" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#0E6377"/><stop offset=".55" stop-color="#1FA7B8"/><stop offset="1" stop-color="#5EEAD4"/></linearGradient></defs><rect width="64" height="64" rx="17" fill="url(#g)"/><g fill="none" stroke="#071528" stroke-width="6.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 32a18 18 0 0 1 18-18 19.5 19.5 0 0 1 13.48 5.48L53 24"/><path d="M50 14v10H40"/><path d="M50 32a18 18 0 0 1-18 18 19.5 19.5 0 0 1-13.48-5.48L11 40"/><path d="M24 40H14v10"/></g></svg>
+  <div class="brand">Halden<span>Sync</span></div>
+  <div class="pill">Zoho implementation &amp; automation</div>
+</div>
+<h1>We make <em>Zoho</em> fit the way your business runs.</h1>
+<div class="bottom">
+  <div><div class="tag">Simplifying Business Through Smart Automation.</div><div class="sub">Zoho CRM · Creator · Books · One · Flow — for growing SMBs</div></div>
+  <div class="url"><small>Free 20-minute review</small>githozaifa.github.io/halden-sync</div>
+</div>
+</body></html>
